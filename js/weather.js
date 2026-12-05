@@ -1,21 +1,21 @@
-// Automatycznie wygenerowane przez potok GitHub Actions (2026-12-05 08:38 UTC)
+// Automatycznie wygenerowane przez potok GitHub Actions (2026-12-05 17:37 UTC)
 window.CAMPUS_WEATHER = {
   "city": "Warszawa (Kampus ALK, ul. Jagiellońska)",
   "source": "Open-Meteo API (Fallback)",
-  "condition": "cloudy",
-  "condition_label": "Umiarkowane zachmurzenie",
-  "icon": "☁️",
-  "temp_c": 2.7,
-  "humidity": 94,
+  "condition": "night",
+  "condition_label": "Nocna sesja na ALK",
+  "icon": "🌙",
+  "temp_c": 2.4,
+  "humidity": 95,
   "precipitation_mm": 0.0,
-  "is_day": true,
+  "is_day": false,
   "campus_alert": "Umiarkowane zachmurzenie nad kampusem. Idealne warunki do nauki i ucieczki przed sesją.",
   "game_effects": {
     "theme_class": "weather-cloudy",
     "particles": "none",
     "player_friction": 0.98,
     "professor_quote": "Gdzie podziały się arkusze z egzaminu z mikroekonomii?!",
-    "hud_badge": "☁️ 2.7°C | Umiarkowane zachmurzenie"
+    "hud_badge": "🌙 2.4°C | Nocna sesja na ALK"
   },
-  "last_updated": "2026-12-05 08:38 UTC"
+  "last_updated": "2026-12-05 17:37 UTC"
 };
