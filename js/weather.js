@@ -1,21 +1,21 @@
-// Automatycznie wygenerowane przez potok GitHub Actions (2026-12-06 22:13 UTC)
+// Automatycznie wygenerowane przez potok GitHub Actions (2026-12-07 03:54 UTC)
 window.CAMPUS_WEATHER = {
   "city": "Warszawa (Kampus ALK, ul. Jagiellońska)",
   "source": "Open-Meteo API (Fallback)",
-  "condition": "snow",
-  "condition_label": "Opady śniegu nad Pragą-Północ",
-  "icon": "❄️",
-  "temp_c": -0.1,
-  "humidity": 88,
+  "condition": "rain",
+  "condition_label": "Opady deszczu na Jagiellońskiej",
+  "icon": "🌧️",
+  "temp_c": -0.2,
+  "humidity": 93,
   "precipitation_mm": 0.0,
   "is_day": false,
-  "campus_alert": "Zimowa aura na ALK! Prószy śnieg, uważaj na zaspy przy wejściu do Budynku D.",
+  "campus_alert": "Uwaga: Posadzka na Patio jest śliska! Profesor narzeka na zmoknięte arkusze ocen.",
   "game_effects": {
-    "theme_class": "weather-snow",
-    "particles": "snow",
-    "player_friction": 0.85,
-    "professor_quote": "Zaspy śnieżne na Jagiellońskiej, a ja muszę sprawdzić 150 egzaminów!",
-    "hud_badge": "❄️ -0.1°C | Opady śniegu nad Pragą-Północ"
+    "theme_class": "weather-rain",
+    "particles": "rain",
+    "player_friction": 0.9,
+    "professor_quote": "Brrr, w taki deszcz moje arkusze ocen zamokną! Panie Kolego, zmykajmy do auli!",
+    "hud_badge": "🌧️ -0.2°C | Opady deszczu na Jagiellońskiej"
   },
-  "last_updated": "2026-12-06 22:13 UTC"
+  "last_updated": "2026-12-07 03:54 UTC"
 };

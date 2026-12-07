@@ -1,23 +1,23 @@
 # 🌦️ Raport Aury na Kampusie ALK – Potok GitHub Actions
 
-* **Data aktualizacji:** `2026-12-06 22:13 UTC`
+* **Data aktualizacji:** `2026-12-07 03:54 UTC`
 * **Źródło danych:** `Open-Meteo API (Fallback)`
 * **Lokalizacja:** Warszawa, ul. Jagiellońska 57/59 (Kampus ALK)
 
 ## Parametry Aury:
 | Parametr | Wartość |
 | :--- | :--- |
-| **Stan ogólny** | ❄️ Opady śniegu nad Pragą-Północ (`snow`) |
-| **Temperatura** | **-0.1 °C** |
-| **Wilgotność względna** | 88 % |
+| **Stan ogólny** | 🌧️ Opady deszczu na Jagiellońskiej (`rain`) |
+| **Temperatura** | **-0.2 °C** |
+| **Wilgotność względna** | 93 % |
 | **Opady** | 0.0 mm |
 | **Pora doby** | Noc 🌙 |
 
 ## Wpływ na Rozgrywkę „Kozminski Escape”:
-* **Komunikat Dziekanatu:** *„Zimowa aura na ALK! Prószy śnieg, uważaj na zaspy przy wejściu do Budynku D.”*
-* **Kwestia Profesora:** *„Zaspy śnieżne na Jagiellońskiej, a ja muszę sprawdzić 150 egzaminów!”*
-* **Efekt graficzny:** `snow`
-* **Współczynnik tarcia (poślizg gracza):** `0.85`
+* **Komunikat Dziekanatu:** *„Uwaga: Posadzka na Patio jest śliska! Profesor narzeka na zmoknięte arkusze ocen.”*
+* **Kwestia Profesora:** *„Brrr, w taki deszcz moje arkusze ocen zamokną! Panie Kolego, zmykajmy do auli!”*
+* **Efekt graficzny:** `rain`
+* **Współczynnik tarcia (poślizg gracza):** `0.9`
 
 ---
 *Wygenerowano autonomicznie przez maszynę wykonawczą GitHub Actions Runner.*
