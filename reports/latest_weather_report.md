@@ -1,6 +1,6 @@
 # 🌦️ Raport Aury na Kampusie ALK – Potok GitHub Actions
 
-* **Data aktualizacji:** `2026-12-20 07:25 UTC`
+* **Data aktualizacji:** `2026-12-20 13:57 UTC`
 * **Źródło danych:** `Open-Meteo API (Fallback)`
 * **Lokalizacja:** Warszawa, ul. Jagiellońska 57/59 (Kampus ALK)
 
@@ -8,8 +8,8 @@
 | Parametr | Wartość |
 | :--- | :--- |
 | **Stan ogólny** | ☁️ Umiarkowane zachmurzenie (`cloudy`) |
-| **Temperatura** | **5.9 °C** |
-| **Wilgotność względna** | 89 % |
+| **Temperatura** | **8.1 °C** |
+| **Wilgotność względna** | 82 % |
 | **Opady** | 0.0 mm |
 | **Pora doby** | Dzień ☀️ |
 
