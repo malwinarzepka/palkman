@@ -4,8 +4,8 @@
   "condition": "night",
   "condition_label": "Nocna sesja na ALK",
   "icon": "🌙",
-  "temp_c": 5.9,
-  "humidity": 89,
+  "temp_c": 6.4,
+  "humidity": 91,
   "precipitation_mm": 0.0,
   "is_day": false,
   "campus_alert": "Umiarkowane zachmurzenie nad kampusem. Idealne warunki do nauki i ucieczki przed sesją.",
@@ -14,7 +14,7 @@
     "particles": "none",
     "player_friction": 0.98,
     "professor_quote": "Gdzie podziały się arkusze z egzaminu z mikroekonomii?!",
-    "hud_badge": "🌙 5.9°C | Nocna sesja na ALK"
+    "hud_badge": "🌙 6.4°C | Nocna sesja na ALK"
   },
-  "last_updated": "2026-12-19 22:40 UTC"
+  "last_updated": "2026-12-20 01:34 UTC"
 }
