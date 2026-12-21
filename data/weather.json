@@ -4,17 +4,17 @@
   "condition": "rain",
   "condition_label": "Opady deszczu na Jagiellońskiej",
   "icon": "🌧️",
-  "temp_c": 9.6,
-  "humidity": 90,
-  "precipitation_mm": 0.0,
-  "is_day": true,
+  "temp_c": 6.9,
+  "humidity": 96,
+  "precipitation_mm": 0.1,
+  "is_day": false,
   "campus_alert": "Uwaga: Posadzka na Patio jest śliska! Profesor narzeka na zmoknięte arkusze ocen.",
   "game_effects": {
     "theme_class": "weather-rain",
     "particles": "rain",
     "player_friction": 0.9,
     "professor_quote": "Brrr, w taki deszcz moje arkusze ocen zamokną! Panie Kolego, zmykajmy do auli!",
-    "hud_badge": "🌧️ 9.6°C | Opady deszczu na Jagiellońskiej"
+    "hud_badge": "🌧️ 6.9°C | Opady deszczu na Jagiellońskiej"
   },
-  "last_updated": "2026-12-21 08:10 UTC"
+  "last_updated": "2026-12-21 18:27 UTC"
 }
