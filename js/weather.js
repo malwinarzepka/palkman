@@ -1,12 +1,12 @@
-// Automatycznie wygenerowane przez potok GitHub Actions (2026-12-21 18:27 UTC)
+// Automatycznie wygenerowane przez potok GitHub Actions (2026-12-22 01:07 UTC)
 window.CAMPUS_WEATHER = {
   "city": "Warszawa (Kampus ALK, ul. Jagiellońska)",
   "source": "Open-Meteo API (Fallback)",
   "condition": "rain",
   "condition_label": "Opady deszczu na Jagiellońskiej",
   "icon": "🌧️",
-  "temp_c": 6.9,
-  "humidity": 96,
+  "temp_c": 5.9,
+  "humidity": 94,
   "precipitation_mm": 0.1,
   "is_day": false,
   "campus_alert": "Uwaga: Posadzka na Patio jest śliska! Profesor narzeka na zmoknięte arkusze ocen.",
@@ -15,7 +15,7 @@ window.CAMPUS_WEATHER = {
     "particles": "rain",
     "player_friction": 0.9,
     "professor_quote": "Brrr, w taki deszcz moje arkusze ocen zamokną! Panie Kolego, zmykajmy do auli!",
-    "hud_badge": "🌧️ 6.9°C | Opady deszczu na Jagiellońskiej"
+    "hud_badge": "🌧️ 5.9°C | Opady deszczu na Jagiellońskiej"
   },
-  "last_updated": "2026-12-21 18:27 UTC"
+  "last_updated": "2026-12-22 01:07 UTC"
 };
