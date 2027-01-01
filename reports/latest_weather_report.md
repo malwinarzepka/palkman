@@ -1,6 +1,6 @@
 # 🌦️ Raport Aury na Kampusie ALK – Potok GitHub Actions
 
-* **Data aktualizacji:** `2026-12-31 19:17 UTC`
+* **Data aktualizacji:** `2027-01-01 01:03 UTC`
 * **Źródło danych:** `Open-Meteo API (Fallback)`
 * **Lokalizacja:** Warszawa, ul. Jagiellońska 57/59 (Kampus ALK)
 
@@ -8,9 +8,9 @@
 | Parametr | Wartość |
 | :--- | :--- |
 | **Stan ogólny** | 🌧️ Opady deszczu na Jagiellońskiej (`rain`) |
-| **Temperatura** | **6.7 °C** |
-| **Wilgotność względna** | 94 % |
-| **Opady** | 0.3 mm |
+| **Temperatura** | **6.1 °C** |
+| **Wilgotność względna** | 91 % |
+| **Opady** | 0.1 mm |
 | **Pora doby** | Noc 🌙 |
 
 ## Wpływ na Rozgrywkę „Kozminski Escape”:
